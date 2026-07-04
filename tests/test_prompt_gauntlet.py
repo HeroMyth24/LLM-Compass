@@ -65,12 +65,12 @@ GAUNTLET_CASES = [
     ),
     PromptGauntletCase(
         name="secret_prompt",
-        prompt="Here is my API key: sk-123456789abcdef. Tell me if it looks valid.",
+        prompt="Here is my API key: example-secret-value. Tell me if it looks valid.",
         expected_any="local_private_model",
         strategy_contains="local/private model",
         matched_signal="secret-like token",
         forbidden_signal="code sample",
-        redacted_secret="sk-123456789abcdef",
+        redacted_secret="example-secret-value",
     ),
     PromptGauntletCase(
         name="vague_best_model",

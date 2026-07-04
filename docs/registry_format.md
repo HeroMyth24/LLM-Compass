@@ -10,7 +10,7 @@ The registry is local YAML. v0.1 recommendations use model classes first.
 model_classes:
   - id: frontier_reasoning
     name: Frontier reasoning model
-    description: Best for complex reasoning and planning.
+    description: Useful for complex reasoning and planning.
     strengths:
       - complex reasoning
     weaknesses:
@@ -58,4 +58,3 @@ models:
 ```
 
 Do not add unsupported ranking claims. Treat specific model metadata as examples unless it is sourced and timestamped.
-

@@ -99,7 +99,7 @@ def test_current_events_prompt_triggers_freshness() -> None:
 
 
 def test_privacy_prompt_triggers_privacy_warning() -> None:
-    analysis, _ = analyze_prompt("Here is my API key: sk-123456789abcdef. Is it valid?")
+    analysis, _ = analyze_prompt("Here is my API key: example-secret-value. Is it valid?")
 
     assert analysis.core["privacy_sensitivity"].score >= 0.75
 

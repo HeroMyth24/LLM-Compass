@@ -1,34 +1,27 @@
 # Roadmap
 
+This is a working list, not a promise. The project should stay useful and honest before it gets bigger.
+
 ## v0.1
 
-- Offline CLI
-- Local registry
-- Terminal, Markdown, and JSON reports
+Shipped foundation:
+
+- offline CLI
+- local registry
+- terminal, Markdown, and JSON reports
 - Prompt Health
-- Model-class recommendations
+- model-class recommendations
 
-## v0.2
+## Likely Next
 
-- Web demo
-- Richer model registry
-- Prompt comparison mode
+- prompt comparison mode
+- better prompt-improvement suggestions
+- richer examples and report fixtures
+- sourced community model metadata
 
-## v0.3
+## Later, Maybe
 
-- Plugin system
-- Benchmark adapters
-- Community registry updates
-
-## v0.4
-
-- Optional provider integrations
-- OpenRouter/LiteLLM integration
-- User-owned API keys
-
-## v1.0
-
-- Explainable recommendation engine
-- Stable plugin API
-- Trusted open model registry
-
+- optional provider integrations
+- optional report export formats
+- benchmark adapters, only if they can be documented honestly
+- public model metadata, only when sources and verification dates are clear

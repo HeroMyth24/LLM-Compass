@@ -10,6 +10,8 @@ assignees: ""
 
 ## Prompt or command
 
+Please redact secrets, customer data, private code, and anything you would not want public.
+
 ## Expected behavior
 
 ## Environment
@@ -17,4 +19,3 @@ assignees: ""
 - Python version:
 - LLM Compass version:
 - Operating system:
-

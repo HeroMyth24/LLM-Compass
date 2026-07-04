@@ -64,7 +64,7 @@ def test_explicit_missing_code_sample_blocks_fast_budget_shortcut() -> None:
 
 def test_privacy_sensitive_prompt_recommends_private_strategy() -> None:
     analysis, health, recommendations = _recommend(
-        "Here is my API key: sk-123456789abcdef. Tell me if it looks valid."
+        "Here is my API key: example-secret-value. Tell me if it looks valid."
     )
     strategy = build_strategy(analysis, health)
 

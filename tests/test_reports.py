@@ -42,7 +42,7 @@ def test_json_report_shape_is_versioned() -> None:
 
 def test_sensitive_prompt_is_redacted_by_default() -> None:
     registry = load_registry()
-    secret = "sk-123456789abcdef"
+    secret = "example-secret-value"
     report = build_report(
         f"Here is my API key: {secret}. Tell me if it looks valid.",
         registry,
@@ -62,13 +62,13 @@ def test_sensitive_prompt_is_redacted_by_default() -> None:
 def test_include_prompt_opt_in_can_include_sensitive_prompt() -> None:
     registry = load_registry()
     report = build_report(
-        "Here is my API key: sk-123456789abcdef. Tell me if it looks valid.",
+        "Here is my API key: example-secret-value. Tell me if it looks valid.",
         registry,
         include_prompt=True,
     )
 
     assert report.original_prompt is not None
-    assert "sk-123456789abcdef" in report.original_prompt
+    assert "example-secret-value" in report.original_prompt
 
 
 def test_terminal_report_uses_human_dimension_labels() -> None:

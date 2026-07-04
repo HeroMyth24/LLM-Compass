@@ -19,8 +19,8 @@ python -m pytest
 - Add tests for new analyzer rules, registry validation, or report fields.
 - Keep reports honest: show evidence and avoid unsupported model-ranking claims.
 - For model profiles, include `status`, `last_verified`, `source_url`, and notes.
+- Do not add real prompts, credentials, customer data, or private code to fixtures or examples.
 
 ## Registry Changes
 
 Prefer adding model classes before adding specific models. Model class recommendations are the main product. Specific models are examples unless they have current, sourced metadata.
-
