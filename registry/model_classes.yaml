@@ -1,0 +1,164 @@
+model_classes:
+  - id: frontier_coding_reasoning
+    name: Frontier coding/reasoning model
+    description: Best fit for difficult code review, architecture reasoning, debugging, and multi-step technical analysis.
+    strengths:
+      - complex technical reasoning
+      - architecture review
+      - subtle correctness analysis
+    weaknesses:
+      - higher cost
+      - slower latency
+      - unnecessary for cleanup-only tasks
+    best_for:
+      - advanced coding review
+      - system design
+      - diagnosing subtle bugs
+    avoid_for:
+      - simple rewriting
+      - formatting
+      - short summarization
+  - id: frontier_reasoning
+    name: Frontier reasoning model
+    description: Strong general reasoning class for ambiguous planning, evaluation, and tradeoff-heavy tasks.
+    strengths:
+      - ambiguous problem solving
+      - multi-step analysis
+      - strategic planning
+    weaknesses:
+      - higher cost
+      - may be excessive for simple tasks
+    best_for:
+      - strategy
+      - complex comparison
+      - root-cause analysis
+    avoid_for:
+      - mechanical edits
+      - short factual transformations
+  - id: long_context_specialist
+    name: Long-context specialist
+    description: Best fit when the task depends on large documents, repositories, transcripts, or many files.
+    strengths:
+      - large context windows
+      - document synthesis
+      - repository-scale review
+    weaknesses:
+      - can cost more
+      - quality still depends on prompt structure
+    best_for:
+      - long documents
+      - codebase review
+      - multi-file analysis
+    avoid_for:
+      - short standalone prompts
+  - id: vision_capable
+    name: Vision-capable model
+    description: Required when the prompt asks a model to inspect screenshots, images, charts, diagrams, or UI mockups.
+    strengths:
+      - image understanding
+      - screenshot review
+      - chart or diagram analysis
+    weaknesses:
+      - requires the actual image input
+      - may be unnecessary for text-only image prompts
+    best_for:
+      - screenshot debugging
+      - visual UI critique
+      - diagram interpretation
+    avoid_for:
+      - writing a prompt for an image model
+  - id: image_generation
+    name: Image generation model
+    description: Required when the requested output is an image, logo, illustration, or visual asset.
+    strengths:
+      - generating visual assets
+      - exploring visual concepts
+    weaknesses:
+      - not a substitute for text reasoning
+      - may require separate editing tools
+    best_for:
+      - logos
+      - illustrations
+      - visual concepts
+    avoid_for:
+      - text-only analysis
+  - id: web_augmented_research
+    name: Web-capable research workflow
+    description: A workflow recommendation for tasks that require current information, citations, prices, laws, or release data.
+    strengths:
+      - current information workflows
+      - source checking
+      - citation-friendly answers
+    weaknesses:
+      - v0.1 does not perform browsing
+      - depends on user-approved tools in a future version
+    best_for:
+      - current events
+      - legal or tax updates
+      - pricing and release comparisons
+    avoid_for:
+      - stable evergreen knowledge
+  - id: fast_budget_model
+    name: Fast budget model
+    description: Good enough for simple rewriting, formatting, short summaries, and low-risk transformations.
+    strengths:
+      - low cost
+      - low latency
+      - enough quality for mechanical tasks
+    weaknesses:
+      - weaker deep reasoning
+      - weaker nuanced code review
+    best_for:
+      - rewriting
+      - formatting
+      - quick summaries
+    avoid_for:
+      - architecture review
+      - high-stakes reasoning
+  - id: local_private_model
+    name: Local/private model
+    description: Best fit when prompt privacy is more important than maximum reasoning quality.
+    strengths:
+      - keeps prompts local
+      - avoids provider exposure
+      - useful for confidential drafts
+    weaknesses:
+      - may be weaker than frontier hosted models
+      - setup may be heavier
+    best_for:
+      - secrets
+      - confidential code
+      - private customer data
+    avoid_for:
+      - tasks requiring the strongest reasoning and no privacy constraints
+  - id: creative_writing
+    name: Creative writing model
+    description: Best fit for story, tone, style, worldbuilding, and long-form creative drafting.
+    strengths:
+      - voice and tone
+      - narrative continuity
+      - style exploration
+    weaknesses:
+      - may not be optimal for factual accuracy
+      - can overproduce without constraints
+    best_for:
+      - fiction
+      - character writing
+      - worldbuilding
+    avoid_for:
+      - legal, medical, or current factual tasks
+  - id: balanced_general_model
+    name: Balanced general model
+    description: Good default for ordinary text tasks when no strong specialized need is detected.
+    strengths:
+      - flexible
+      - cost-conscious
+      - good default quality
+    weaknesses:
+      - not specialized for vision, secrets, or deep code review
+    best_for:
+      - general assistance
+      - medium-difficulty text tasks
+    avoid_for:
+      - tasks with clear specialized needs
+

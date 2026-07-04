@@ -1,0 +1,3 @@
+Review my Rust emulator architecture and identify memory model risks.
+Group findings by severity and suggest concrete fixes where possible.
+

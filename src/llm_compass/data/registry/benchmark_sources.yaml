@@ -1,0 +1,8 @@
+benchmark_sources:
+  - id: example-benchmark-source
+    name: Example Benchmark Source
+    enabled: false
+    used_by_v0_1: false
+    source_url: "https://example.com"
+    notes: "Reserved for future benchmark ingestion. v0.1 recommendations do not use benchmark sources."
+

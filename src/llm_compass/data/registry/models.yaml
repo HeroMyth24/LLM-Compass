@@ -1,0 +1,116 @@
+models:
+  - id: example-frontier-coding
+    name: Example Frontier Coding Model
+    provider: example-provider
+    status: example
+    model_class:
+      - frontier_coding_reasoning
+      - frontier_reasoning
+    context_window: 200000
+    modalities:
+      input:
+        - text
+      output:
+        - text
+    supports_tools: true
+    supports_vision: false
+    supports_audio: false
+    strengths:
+      - complex reasoning
+      - architecture planning
+      - code review
+    weaknesses:
+      - higher cost
+      - slower latency
+    pricing:
+      input_per_million_tokens_usd: null
+      output_per_million_tokens_usd: null
+    last_verified: "2026-07-03"
+    source_url: "https://example.com"
+    notes: "Example placeholder. Replace with verified provider metadata before marking as community or verified."
+  - id: example-long-context
+    name: Example Long Context Reasoning Model
+    provider: example-provider
+    status: example
+    model_class:
+      - long_context_specialist
+      - frontier_reasoning
+    context_window: 1000000
+    modalities:
+      input:
+        - text
+      output:
+        - text
+    supports_tools: true
+    supports_vision: false
+    supports_audio: false
+    strengths:
+      - long document analysis
+      - multi-file synthesis
+    weaknesses:
+      - can be expensive
+      - may be excessive for short tasks
+    pricing:
+      input_per_million_tokens_usd: null
+      output_per_million_tokens_usd: null
+    last_verified: "2026-07-03"
+    source_url: "https://example.com"
+    notes: "Example placeholder. Not a live ranking or pricing claim."
+  - id: example-fast-budget
+    name: Example Fast Budget Model
+    provider: example-provider
+    status: example
+    model_class:
+      - fast_budget_model
+      - balanced_general_model
+    context_window: 32000
+    modalities:
+      input:
+        - text
+      output:
+        - text
+    supports_tools: false
+    supports_vision: false
+    supports_audio: false
+    strengths:
+      - fast rewrites
+      - low-cost summaries
+    weaknesses:
+      - weaker deep reasoning
+      - weaker architecture analysis
+    pricing:
+      input_per_million_tokens_usd: null
+      output_per_million_tokens_usd: null
+    last_verified: "2026-07-03"
+    source_url: "https://example.com"
+    notes: "Example placeholder. Hidden from normal reports unless requested."
+  - id: example-vision
+    name: Example Vision-Capable Model
+    provider: example-provider
+    status: example
+    model_class:
+      - vision_capable
+      - balanced_general_model
+    context_window: 128000
+    modalities:
+      input:
+        - text
+        - image
+      output:
+        - text
+    supports_tools: false
+    supports_vision: true
+    supports_audio: false
+    strengths:
+      - screenshot analysis
+      - diagram inspection
+    weaknesses:
+      - requires image input
+      - not an image generator
+    pricing:
+      input_per_million_tokens_usd: null
+      output_per_million_tokens_usd: null
+    last_verified: "2026-07-03"
+    source_url: "https://example.com"
+    notes: "Example placeholder. Replace with sourced model metadata before using as a real profile."
+
